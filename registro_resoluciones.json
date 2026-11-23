@@ -1,0 +1,34 @@
+[
+    {
+        "id_caso": "CASO-001",
+        "veredicto": "Denegado",
+        "articulo_citado": "Artículo 2",
+        "monto_aprobado": 0.0,
+        "fundamento": "Se trata de un robo parcial (accesorios removibles), no de un robo total del vehículo. La póliza solo cubre el robo total (Artículo 1) y excluye expresamente el robo de accesorios como radios y espejos (Artículo 2).",
+        "fecha": "2026-11-23T11:38:52"
+    },
+    {
+        "id_caso": "CASO-002",
+        "veredicto": "Aprobado",
+        "articulo_citado": "Artículo 1",
+        "monto_aprobado": 12000.0,
+        "fundamento": "Se trata de un robo total del vehículo, cubierto por el Artículo 1. Monto aprobado $12000.",
+        "fecha": "2026-11-23T11:40:07"
+    },
+    {
+        "id_caso": "CASO-003",
+        "veredicto": "Aprobado",
+        "articulo_citado": "Artículo 3",
+        "monto_aprobado": 7500.0,
+        "fundamento": "Se trata de una colisión cuyo monto ($7500) está dentro del tope de $10000 del Artículo 3.",
+        "fecha": "2026-11-23T11:41:11"
+    },
+    {
+        "id_caso": "CASO-004",
+        "veredicto": "Escalado",
+        "articulo_citado": "Artículo 8",
+        "monto_aprobado": 0.0,
+        "fundamento": "Monto $16000 supera el tope de$10000 del Artículo 3; el Artículo 8 exige revisor humano.",
+        "fecha": "2026-11-23T11:42:09"
+    }
+]
